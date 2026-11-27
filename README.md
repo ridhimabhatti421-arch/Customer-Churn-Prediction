@@ -2,7 +2,7 @@
 
 An interactive machine learning web app that predicts whether a telecom customer is likely to churn, and explains why using SHAP.
 
-🔗 **Live demo:** 
+🔗 **Live demo:**  https://customer-churn-prediction-lveljucgz8mcuejanpps2m.streamlit.app/
 
 ---
 
