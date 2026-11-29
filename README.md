@@ -66,7 +66,7 @@ Customer-churn-prediction/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/Customer-churn-prediction.git
+git clone https://github.com/ridhimabhatti421-arch/Customer-churn-prediction.git
 cd Customer-churn-prediction
 
 # 2. Install dependencies
